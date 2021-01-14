@@ -15,4 +15,4 @@
 
 [VI.    Database Application](https://github.com/ericchu2595/daycare_database/wiki/VI.-Database-Application)
 
-VII.   Conclusions
+[VII.   Conclusions](https://github.com/ericchu2595/daycare_database/wiki/VII.-Conclusions)

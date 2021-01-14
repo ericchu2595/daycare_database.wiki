@@ -7,7 +7,7 @@
 
 [II.   ER Model using UML Notation](https://github.com/ericchu2595/daycare_database/wiki/II.-ER-Model-using-UML-Notation)
 
-III.   Conversion to Relational Model
+[III.   Conversion to Relational Model](https://github.com/ericchu2595/daycare_database/wiki/III.-Conversion-to-Relational-Model)
 
 IV.    Normalization
 

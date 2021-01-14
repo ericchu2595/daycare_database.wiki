@@ -3,8 +3,7 @@
 
 
 
-
-
+I.     [Business Scenario](https://github.com/ericchu2595/daycare_database/wiki/I.-Business-Scenario)
 
 II.    ER Model using UML Notation
 

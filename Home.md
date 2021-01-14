@@ -1,5 +1,23 @@
 # **Welcome to the Daycare Database Wiki!**
 
+
+## Table of Contents
+
+I.     Business Scenario
+
+II.    ER Model using UML Notation
+
+III.   Conversion to Relational Model
+
+IV.    Normalization
+
+V.     Creating the Database Schema with SQL
+
+VI.    Database Application
+
+VII.   Conclusions
+
+
 **I.    Business Scenario**
  
 Our daycare company has been operating in Brooklyn, New York for the past 10 years. Over the course of our business, we have realized that each child needs his/her proper attention, and that there are a lot of people, steps, and various moving parts in the process. Customers can sign up for certain programs, and plans, and it is our job to keep everything in order. We have been collecting information about our clients and children in an outdated way, in which we were heavily Excel and spreadsheet based. Now, as we continue to grow, we are looking for a new and more technological way to keep all of our information in an easy to navigate, and organized database. We are seeking to replace our previous manual method of tracking the business with a more efficient and scalable database where we can more easily store, manage, update, and retrieve our data. Through organizing our data in a more effective and automated way, we will be able to provide our customers with better service, and continue to grow our business as a whole. 

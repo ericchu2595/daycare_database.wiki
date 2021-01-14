@@ -11,7 +11,7 @@
 
 [IV.    Normalization](https://github.com/ericchu2595/daycare_database/wiki/IV.---Normalization)
 
-V.     Creating the Database Schema with SQL
+[V.     Creating the Database Schema with SQL](https://github.com/ericchu2595/daycare_database/blob/main/sql_code)
 
 VI.    Database Application
 

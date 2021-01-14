@@ -1,4 +1,5 @@
-Normalization (Steps):
+## **Normalization (Steps):**
+
 Child (Child_ID, First_Name, Last_Name, DOB, Gender, SSN, Age, Emergency_Contact, Food_Allergies, Meal_Preference, Napping_Hours, Start_Date, End_Date, GuardianID, Program_ID)
 Key: Child_ID
 FD1: Child_ID → First_Name, Last_Name, DOB, Gender, SSN, Age, Emergency_Contact, Food_Allergies, Meal_Preference, Napping_Hours, Start_Date, End_Date, Guardian_ID, Program_ID

@@ -18,4 +18,5 @@ Vendors
 
 **II. ER Model using UML Notation**
 
-![](![image](https://user-images.githubusercontent.com/65094289/104543560-ac3c9f00-55f3-11eb-8ca1-d12f7958151d.png))
+![image](https://user-images.githubusercontent.com/65094289/104543560-ac3c9f00-55f3-11eb-8ca1-d12f7958151d.png)
+

@@ -3,7 +3,7 @@
 
 ## Table of Contents
 
-I.     Business Scenario
+
 
 II.    ER Model using UML Notation
 

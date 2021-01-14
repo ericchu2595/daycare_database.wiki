@@ -4,4 +4,10 @@ The information needed in order to take advantage of this opportunity, and creat
 
 Initial list of entities (tables) that have been identified. This should come naturally from the above discussions.
 
-Some entities may include, but are not limited to: Guardian Child Program Employee Supplies Vendors
+Some entities may include, but are not limited to: 
+* Guardian 
+* Child 
+* Program 
+* Employee 
+* Supplies 
+* Vendors

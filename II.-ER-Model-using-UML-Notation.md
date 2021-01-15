@@ -2,9 +2,9 @@
 
 ![image](https://user-images.githubusercontent.com/65094289/104543560-ac3c9f00-55f3-11eb-8ca1-d12f7958151d.png)
 
-**Relationship Sentences:**
+**Relationship Sentences:** 
 
-One Guardian MAY BE (0) enrolling one or more (/*) Children 0..*
+One Guardian MAY BE (0) enrolling one or more ( * ) Children 0..*
 
 One Child MUST BE (1) enrolled by one and only one (1) Guardian 1..1
 

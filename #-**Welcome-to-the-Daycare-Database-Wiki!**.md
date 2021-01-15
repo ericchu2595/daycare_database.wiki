@@ -1,5 +1,3 @@
-# **Welcome to the Daycare Database Wiki!**
-
 
 ##  Table of Contents
 

@@ -4,7 +4,7 @@
 
 **Relationship Sentences:**
 
-One Guardian MAY BE (0) enrolling one or more (*) Children 0..*
+One Guardian MAY BE (0) enrolling one or more (/*) Children 0..*
 
 One Child MUST BE (1) enrolled by one and only one (1) Guardian 1..1
 
